@@ -1,0 +1,172 @@
+body
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.container
+{
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.header
+{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1
+{
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p
+{
+    margin-top: 5px;
+    color: #666;
+}
+
+.order-form
+{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+label
+{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+select
+{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.radio-group
+{
+    margin-top: 15px;
+}
+
+.radio-group label
+{
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+button
+{
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: none;
+    background: #2d6cdf;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover
+{
+    background: #1f56b3;
+}
+
+.reset-link
+{
+    margin-left: 15px;
+    color: #d9534f;
+    text-decoration: none;
+}
+
+.reset-link:hover
+{
+    text-decoration: underline;
+}
+
+.info-grid
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card
+{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h2
+{
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.price
+{
+    font-size: 24px;
+    font-weight: bold;
+    color: #2d6cdf;
+}
+
+.receipt-card
+{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.actions
+{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button
+{
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background: #2d6cdf;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover
+{
+    background: #1f56b3;
+}
+
+.button.danger
+{
+    background: #d9534f;
+}
+
+.button.danger:hover
+{
+    background: #b52b27;
+}
+
+.full
+{
+    grid-column: 1 / -1;
+}
